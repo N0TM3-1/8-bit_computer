@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   viewBox="-80 -80 220 520"
+   version="1.1">
+  <sodipodi:namedview showgrid="true">
+    <inkscape:grid
+       type="xygrid"
+       empspacing="4"
+       spacingx="5"
+       spacingy="5" />
+  </sodipodi:namedview>
+  <rect stroke="black" stroke-width="4" fill="#ffffb4" fill-opacity="0.78431374" x="0" y="-10" width="60" height="380"/>
+    <text id="label" fill="#000000" font-size="24" text-anchor="middle" x="30" y="-20">Label</text>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A0" cx="0" cy="0" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="6">IN_A0</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A1" cx="0" cy="20" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="26">IN_A1</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A2" cx="0" cy="40" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="46">IN_A2</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A3" cx="0" cy="60" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="66">IN_A3</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A4" cx="0" cy="80" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="86">IN_A4</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A5" cx="0" cy="100" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="106">IN_A5</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A6" cx="0" cy="120" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="126">IN_A6</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_A7" cx="0" cy="140" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="146">IN_A7</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B0" cx="0" cy="160" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="166">IN_B0</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B1" cx="0" cy="180" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="186">IN_B1</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B2" cx="0" cy="200" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="206">IN_B2</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B3" cx="0" cy="220" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="226">IN_B3</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B4" cx="0" cy="240" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="246">IN_B4</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B5" cx="0" cy="260" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="266">IN_B5</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B6" cx="0" cy="280" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="286">IN_B6</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:IN_B7" cx="0" cy="300" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="306">IN_B7</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:SEL_0" cx="0" cy="320" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="326">SEL_0</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:SEL_1" cx="0" cy="340" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="346">SEL_1</text>
+  </g>
+  <g>
+    <circle fill="#0000b2" id="pin:SEL_2" cx="0" cy="360" r="3"/>
+    <text fill="#808080" font-size="18" x="4" y="366">SEL_2</text>
+  </g>
+  <g>
+    <circle fill="#b20000" id="pin:RES" cx="60" cy="0" r="3"/>
+    <text fill="#808080" font-size="18" text-anchor="end" x="56" y="6">RES</text>
+  </g>
+  <g>
+    <circle fill="#b20000" id="pin:C" cx="60" cy="20" r="3"/>
+    <text fill="#808080" font-size="18" text-anchor="end" x="56" y="26">C</text>
+  </g>
+  <g>
+    <circle fill="#b20000" id="pin:R" cx="60" cy="40" r="3"/>
+    <text fill="#808080" font-size="18" text-anchor="end" x="56" y="46">R</text>
+  </g>
+</svg>
